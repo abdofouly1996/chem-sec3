@@ -229,6 +229,8 @@ table.units td.ltr{direction:ltr;text-align:center;font-weight:700}
 
 .foot{font-size:11px;color:var(--muted);line-height:1.9;text-align:center;margin-top:26px;padding-top:14px;border-top:1px dashed var(--line)}
 .foot b{color:var(--brand)}
+.foot .credit{display:block;margin-top:10px;font-size:13px;font-weight:700;color:var(--brand);letter-spacing:.2px;line-height:1.8}
+.credit{text-align:center;font-size:13px;font-weight:700;color:var(--brand);margin:22px 0 6px}
 
 /* ---- subscription ---- */
 .freebar{background:linear-gradient(135deg,#0b2e4f,#0e7490);color:#fff;border-radius:18px;padding:14px 16px;display:flex;align-items:center;gap:12px;box-shadow:0 10px 22px rgba(11,46,79,.25);margin-bottom:16px}
