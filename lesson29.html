@@ -1,0 +1,91 @@
+<!doctype html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="theme-color" content="#0d3b66">
+<title>تأين الماء والحاصل الأيوني Kw والرقم الهيدروجيني pH | الكيمياء — الثالث الثانوي</title>
+<link rel="stylesheet" href="styles.css">
+</head>
+<body>
+<header class="appbar">
+  <a class="back" href="chemistry.html" aria-label="رجوع">›</a>
+  <span class="ttl">الكيمياء · الثالث الثانوي</span>
+  <div class="crumbs">الكيمياء / الباب الثالث: الاتزان الكيميائي / <b>الدرس التاسع</b></div>
+</header>
+
+<main class="container">
+<div class="lesson-head"><h1>تأين الماء والحاصل الأيوني Kw والرقم الهيدروجيني pH</h1></div>
+<p class="lead">تأين الماء وKw = 10 اس -14 عند 25 درجة، وعلاقة أيون الهيدروجين بأيون الهيدروكسيل، وتعريف pH وpOH وقاعدة pH + pOH = 14، وحموضة وقاعدية المحاليل بالأرقام.</p>
+
+<section class="player">
+  <div class="top">
+    <span class="ic"><svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linejoin="round"><path d="M4 14v-2a8 8 0 0 1 16 0v2"/><path d="M4 14h2.5a1 1 0 0 1 1 1v4a1 1 0 0 1-1 1H5a1 1 0 0 1-1-1zM20 14h-2.5a1 1 0 0 0-1 1v4a1 1 0 0 0 1 1H19a1 1 0 0 0 1-1z"/></svg></span>
+    <div>
+      <b>الشرح الصوتي</b>
+      <small>صوت مدرس مصري · نفس الدرس بالعامية المصرية</small>
+    </div>
+  </div>
+  <div class="row">
+    <button class="pbtn" id="playBtn" aria-label="تشغيل">▶</button>
+    <div class="pbody">
+      <div class="bars" id="bars"></div>
+      <input type="range" id="seek" min="0" max="100" value="0" step="0.1" aria-label="موضع التشغيل">
+      <div class="ptime"><span id="cur">0:00</span><span id="dur">--:--</span></div>
+    </div>
+    <button class="speed" id="speed">1×</button>
+  </div>
+  <audio id="audio" src="audio/lesson29.mp3" preload="metadata"></audio>
+</section>
+<h2><span class="n">1</span> تأين الماء والحاصل الأيوني Kw</h2>
+<p>حتى الماء النقي يتأين بنسبة صغيرة جدًا، ويوجد اتزان بين الجزيئات غير المتأينة والأيونات. وبإهمال تركيز الماء غير المتأين (لأنه مقدار ثابت) يؤول تعبير الاتزان إلى:</p>
+<div class="law-f"><b>Kw = [H⁺][OH⁻] = 10⁻¹⁴</b> عند 25°C<br>الحاصل الأيوني للماء: حاصل ضرب تركيزي أيون الهيدروجين وأيون الهيدروكسيل الناتجين من تأين الماء.</div>
+<p>والماء النقي متعادل، فـ [H⁺] = [OH⁻] = <b>10⁻⁷</b> مول/لتر. وإذا زاد تركيز أحد الأيونين قل تركيز الآخر بنفس المقدار، لأن حاصل الضرب ثابت.</p>
+
+<h2><span class="n">2</span> الرقم الهيدروجيني pH وpOH</h2>
+<div class="law-f"><b>pH = −log[H⁺]</b> &nbsp;،&nbsp; <b>pOH = −log[OH⁻]</b><br><b>pH + pOH = 14</b> عند 25°C</div>
+<table class="t"><tr><th>المحلول</th><th>pH</th><th>pOH</th></tr>
+<tr><td>متعادل</td><td>7</td><td>7</td></tr>
+<tr><td>حامضي</td><td>أقل من 7</td><td>أكبر من 7</td></tr>
+<tr><td>قاعدي</td><td>أكبر من 7</td><td>أقل من 7</td></tr></table>
+<p>مثال: محلول pH = 5 ← pOH = 9. ومحلول pH = 8 ← pOH = 6.</p>
+
+<h2><span class="n">3</span> ملاحظات بتحسم الأسئلة</h2>
+<ul>
+<li>كلما قلّ pH زادت الحموضة: pH = 3 أكثر حموضة من pH = 5، والفرق بينهما 100 مرة في تركيز الأيون.</li>
+<li>لو المسألة أعطتك pH وأرادت التركيز: [H⁺] = 10<sup>−pH</sup>.</li>
+<li>المحلول القاعدي فيه أيون هيدروجين أيضًا، لكن أقل من 10⁻⁷، وأيون الهيدروكسيل أكثر.</li>
+</ul>
+
+<div class="summary"><b>خلاصة الدرس:</b> Kw = 10⁻¹⁴ عند 25°، والماء المتعادل 10⁻⁷ لكل أيون، وpH + pOH = 14، والحموضة بتزيد كل ما الرقم يقل.</div>
+
+<section class="quiz" id="quiz">
+  <div class="quiz-head">
+    <h2>اختبر نفسك</h2>
+    <span class="cnt" id="cnt">0 / 5</span>
+  </div>
+  <p class="quiz-sub">5 أسئلة اختيار من متعدد · التصحيح فوري مع تفسير لكل إجابة</p>
+  <div id="qlist"></div>
+  <div class="result" id="result">
+    <div class="ring" id="ring"><b id="score">0/5</b></div>
+    <h3 id="rTitle">خلصت الأسئلة</h3>
+    <p id="rText"></p>
+    <div class="actions">
+      <button class="btn primary" id="again">أعد المحاولة</button>
+      <button class="btn ghost" id="review">راجع الدرس</button>
+    </div>
+  </div>
+</section>
+
+<p class="foot">
+  <b>شرح من تأليفنا</b> مبني على منهج وزارة التربية والتعليم المصرية للصف الثالث الثانوي 2026 / 2027 — الباب الثالث: الاتزان الكيميائي.<br>
+  النص مش منقول من كتاب الوزارة، والموقع مش بينشر ملفات الوزارة.
+</p>
+</main>
+<script src="player.js"></script>
+<script>
+window.QUIZ = [{"q": "الحاصل الأيوني للماء Kw عند 25 درجة يساوي:", "o": ["10 اس -14", "10 اس -7", "10 اس -1", "14"], "c": 0, "e": "Kw = [H+][OH-] = 10 اس -14 عند 25 درجة، وهو مقدار ثابت عند درجة الحرارة الواحدة."}, {"q": "في الماء النقي عند 25 درجة يكون تركيز أيون الهيدروجين:", "o": ["10 اس -7 مول/لتر", "10 اس -14 مول/لتر", "صفر", "10 اس -1 مول/لتر"], "c": 0, "e": "الماء متعادل، فتركيز أيون الهيدروجين يساوي تركيز أيون الهيدروكسيل، وحاصل ضربهما 10 اس -14."}, {"q": "إذا زاد تركيز أيون الهيدروجين في محلول فإن تركيز أيون الهيدروكسيل:", "o": ["يقل", "يزيد بنفس المقدار", "لا يتغير", "يبقى صفرًا"], "c": 0, "e": "حاصل الضرب ثابت عند درجة الحرارة الواحدة، فالزيادة في أحدهما تقابلها نقص في الآخر."}, {"q": "الرقم الهيدروجيني pH يُعرَّف بأنه:", "o": ["سالب لوغاريتم تركيز أيون الهيدروجين", "لوغاريتم تركيز أيون الهيدروكسيل", "تركيز أيون الهيدروجين × 10", "حاصل ضرب التركيزين"], "c": 0, "e": "pH = سالب لوغاريتم [H+]، وpOH = سالب لوغاريتم [OH-]."}, {"q": "محلول pH له = 8 عند 25 درجة يكون:", "o": ["قاعديًا وpOH له = 6", "حامضيًا وpOH له = 6", "متعادلًا", "قاعديًا وpOH له = 8"], "c": 0, "e": "pH أكبر من 7 يعني قاعدي، وpH + pOH = 14 فـ pOH = 6."}];
+</script>
+<script src="quiz.js"></script>
+</body>
+</html>
