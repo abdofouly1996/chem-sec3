@@ -1,0 +1,91 @@
+<!doctype html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="theme-color" content="#0d3b66">
+<title>حاصل الإذابة ودرجة الذوبان | الكيمياء — الثالث الثانوي</title>
+<link rel="stylesheet" href="styles.css">
+</head>
+<body>
+<header class="appbar">
+  <a class="back" href="chemistry.html" aria-label="رجوع">›</a>
+  <span class="ttl">الكيمياء · الثالث الثانوي</span>
+  <div class="crumbs">الكيمياء / الباب الثالث: الاتزان الكيميائي / <b>الدرس العاشر</b></div>
+</header>
+
+<main class="container">
+<div class="lesson-head"><h1>حاصل الإذابة ودرجة الذوبان</h1></div>
+<p class="lead">المحلول المشبع والاتزان الديناميكي، ودرجة الذوبان، وتعريف حاصل الإذابة Ksp وأسسه من المعادلة الموزونة، ومثال كبريتات الفضة المحسوب.</p>
+
+<section class="player">
+  <div class="top">
+    <span class="ic"><svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linejoin="round"><path d="M4 14v-2a8 8 0 0 1 16 0v2"/><path d="M4 14h2.5a1 1 0 0 1 1 1v4a1 1 0 0 1-1 1H5a1 1 0 0 1-1-1zM20 14h-2.5a1 1 0 0 0-1 1v4a1 1 0 0 0 1 1H19a1 1 0 0 0 1-1z"/></svg></span>
+    <div>
+      <b>الشرح الصوتي</b>
+      <small>صوت مدرس مصري · نفس الدرس بالعامية المصرية</small>
+    </div>
+  </div>
+  <div class="row">
+    <button class="pbtn" id="playBtn" aria-label="تشغيل">▶</button>
+    <div class="pbody">
+      <div class="bars" id="bars"></div>
+      <input type="range" id="seek" min="0" max="100" value="0" step="0.1" aria-label="موضع التشغيل">
+      <div class="ptime"><span id="cur">0:00</span><span id="dur">--:--</span></div>
+    </div>
+    <button class="speed" id="speed">1×</button>
+  </div>
+  <audio id="audio" src="audio/lesson30.mp3" preload="metadata"></audio>
+</section>
+<h2><span class="n">1</span> المحلول المشبع والاتزان الديناميكي</h2>
+<p>لكل ملح صلب حد معين للذوبان عند درجة حرارة معينة. عند الوصول لهذا الحد تصبح المادة المذابة في <b>اتزان ديناميكي</b> مع المادة غير المذابة، ويُوصف المحلول بأنه <b>مشبع</b>.</p>
+<div class="example"><b>مدى الذوبانية واسع جدًا:</b><br>نترات البوتاسيوم: 31.6 جم / 100 جم ماء عند 20°C<br>كلوريد الفضة: 0.000165 جم / 100 جم ماء عند 20°C</div>
+
+<h2><span class="n">2</span> درجة الذوبان</h2>
+<p><b>درجة الذوبان:</b> تركيز المحلول المشبع من الملح شحيح الذوبان عند درجة حرارة معينة.</p>
+<p>ومثال الملح شحيح الذوبان: بروميد الرصاص PbBr₂ يذوب قليلًا ويتأين:</p>
+<div class="law-f">PbBr₂ ⇌ Pb²⁺ + 2Br⁻</div>
+
+<h2><span class="n">3</span> حاصل الإذابة Ksp</h2>
+<div class="law-f"><b>Ksp</b> لمركب أيوني شحيح الذوبان = حاصل ضرب تركيز أيوناته (مول/لتر)، كل منها مرفوع لأس يساوي عدد مولات الأيونات، في حالة اتزان مع محلوله المشبع.<br><br>Ksp(PbBr₂) = [Pb²⁺][Br⁻]²</div>
+<p>الأس يأتي من المعادلة الموزونة، والملح الصلب غير المذاب لا يدخل في التعبير لأن تركيزه ثابت.</p>
+
+<h2><span class="n">4</span> مثال محسوب: كبريتات الفضة</h2>
+<div class="example">Ag₂SO₄ ⇌ 2Ag⁺ + SO₄²⁻، ودرجة الذوبان s = 1.4×10⁻² مول/لتر.<br>
+[Ag⁺] = 2s ، [SO₄²⁻] = s<br>
+Ksp = (2s)²(s) = 4s³ = 4 × (1.4×10⁻²)³ ≈ <b>1.1×10⁻⁵</b></div>
+<p>قيمة صغيرة جدًا ← الملح شحيح الذوبان وأيوناته قليلة في المحلول المشبع.</p>
+<p>ولو المسألة بالعكس (أعطتك Ksp وأرادت درجة الذوبان): اكتب التعبير بالـ s، ساوِ بـ Ksp، وحل المعادلة.</p>
+
+<div class="summary"><b>خلاصة الدرس:</b> المحلول المشبع = اتزان ديناميكي بين المذاب وغير المذاب. Ksp من أسس المعادلة الموزونة، وبيتغير بالحرارة فقط، ومنه تُحسب درجة الذوبان والعكس.</div>
+
+<section class="quiz" id="quiz">
+  <div class="quiz-head">
+    <h2>اختبر نفسك</h2>
+    <span class="cnt" id="cnt">0 / 5</span>
+  </div>
+  <p class="quiz-sub">5 أسئلة اختيار من متعدد · التصحيح فوري مع تفسير لكل إجابة</p>
+  <div id="qlist"></div>
+  <div class="result" id="result">
+    <div class="ring" id="ring"><b id="score">0/5</b></div>
+    <h3 id="rTitle">خلصت الأسئلة</h3>
+    <p id="rText"></p>
+    <div class="actions">
+      <button class="btn primary" id="again">أعد المحاولة</button>
+      <button class="btn ghost" id="review">راجع الدرس</button>
+    </div>
+  </div>
+</section>
+
+<p class="foot">
+  <b>شرح من تأليفنا</b> مبني على منهج وزارة التربية والتعليم المصرية للصف الثالث الثانوي 2026 / 2027 — الباب الثالث: الاتزان الكيميائي.<br>
+  النص مش منقول من كتاب الوزارة، والموقع مش بينشر ملفات الوزارة.
+</p>
+</main>
+<script src="player.js"></script>
+<script>
+window.QUIZ = [{"q": "المحلول المشبع هو الذي:", "o": ["تكون فيه المادة المذابة في اتزان ديناميكي مع المادة غير المذابة", "لا يحتوي أي مادة مذابة", "يحتوي على ماء أكثر", "لا يوصل الكهرباء"], "c": 0, "e": "عند حد الذوبان تفضل كمية غير مذابة في اتزان مع الأيونات المذابة، فالمحلول مشبع."}, {"q": "درجة الذوبان هي:", "o": ["تركيز المحلول المشبع من الملح شحيح الذوبان عند درجة حرارة معينة", "كتلة الملح غير المذاب", "عدد مولات الماء", "حاصل ضرب التركيزين"], "c": 0, "e": "ده تعريف الكتاب لدرجة الذوبان، وهي تركيز المحلول المشبع."}, {"q": "تعبير حاصل الإذابة لبروميد الرصاص PbBr2 هو:", "o": ["[Pb2+][Br-]²", "[Pb2+][Br-]", "[Pb2+]²[Br-]", "[Pb2+] + [Br-]"], "c": 0, "e": "المعادلة بتدي أيون رصاص واحد وأيونين بروميد، فالبروميد بيترفع للأس 2."}, {"q": "لملح Ag2SO4 درجة ذوبان s فإن Ksp يساوي:", "o": ["4s³", "s²", "2s²", "s³"], "c": 0, "e": "[Ag+] = 2s و[SO4 2-] = s، فـ Ksp = (2s)²(s) = 4s³."}, {"q": "حاصل الإذابة Ksp يتغير بتغير:", "o": ["درجة الحرارة", "كمية الملح الصلب في القاع", "حجم الماء", "إضافة عامل حفاز"], "c": 0, "e": "Ksp ثابت عند درجة حرارة معينة، وزيادة الملح الصلب لا تغيّر تركيز الأيونات في محلول مشبع."}];
+</script>
+<script src="quiz.js"></script>
+</body>
+</html>
