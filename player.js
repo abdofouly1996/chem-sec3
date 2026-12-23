@@ -25,6 +25,7 @@
     var on = Math.round(p*N);
     for(var i=0;i<N;i++) els[i].className = (i<on?'on':'');
   }
+  if(a.dataset && a.dataset.dur){ dur.textContent = a.dataset.dur; }
   a.addEventListener('loadedmetadata', paint);
   a.addEventListener('timeupdate', paint);
   a.addEventListener('ended', function(){ btn.textContent='▶'; paint(); });
